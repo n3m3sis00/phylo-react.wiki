@@ -3,14 +3,14 @@ You can contribute in three ways to the repository
 * Application Development (see examples folder)
 * Documentation and New Previews development using phylo-react
 
-### Package Development
+## Package Development
 Phylo-react is a react component library, Here are the some steps to follow for creating new component or changing existing one.
 
 * All components resides in src/components folder
 * Open a file(like Tree.js, MSAsvg.js, etc) or create new.
 * Do changes that are required
 
-# How to see the changes and its effect in the browser
+### How to see the changes and its effect in the browser
 for this purpose we use storybook
 * Run following commands
 ```bash
@@ -18,7 +18,7 @@ yarn
 yarn storybook
 ```
 
-### Application Development 
+## Application Development 
 Example folder contains a React application which was intended to serve as demo application but we are extending it to a fully fledged Application for Phylogenetic analysis in browser.
 
 * cd in to examples folder
@@ -28,6 +28,6 @@ Example folder contains a React application which was intended to serve as demo 
 yarn  
 yarn start
 ```
-### Documentation and Use cases of phylo-react
+## Documentation and Use cases of phylo-react
 we uses storybook for documentation and component preview
 just add you preview in src/stories folder with suffix .stories.js 

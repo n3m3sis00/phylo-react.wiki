@@ -7,11 +7,11 @@ You can contribute in three ways to the repository
 Phylo-react is a react component library, Here are the some steps to follow for creating new component or changing existing one.
 
 * All components resides in src/components folder
-* Open a file(like Tree.js, MSAsvg.js, etc) or create new.
+* Open a file (like Tree.js, MSAsvg.js, etc) or create new.
 * Do changes that are required
 
 ### How to see the changes and its effect in the browser
-for this purpose we use storybook
+For this purpose we use storybook
 * Run following commands
 ```bash
 yarn 
@@ -29,5 +29,5 @@ yarn
 yarn start
 ```
 ## Documentation and Use cases of phylo-react
-we uses storybook for documentation and component preview
-just add you preview in src/stories folder with suffix .stories.js 
+* We use storybook for documentation and component preview
+* Just add preview in src/stories folder with suffix .stories.js 
